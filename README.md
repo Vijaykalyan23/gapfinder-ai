@@ -10,6 +10,9 @@ GapFinder follows this end-to-end workflow:
 
 A student uploads a syllabus, study notes, and/or previous exam papers. GapFinder extracts the syllabus topics, retrieves relevant material, generates grounded diagnostic quizzes, scores the answers, classifies knowledge gaps as **Weak**, **Medium**, **Strong**, or **Not Assessed**, and creates a revision schedule. It is therefore an assessment and learning-gap engine—not only a passive chatbot.
 
+<img width="1858" height="902" alt="Screenshot 2026-11-27 142249" src="https://github.com/user-attachments/assets/f2e8b90f-e732-46e3-a511-b4777f8cb6b4" />
+
+
 ## System Architecture
 
 ```text
