@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+pymupdf
+sqlalchemy
+python-dotenv
+google-genai
+chromadb
+PyJWT>=2.10,<3
+numpy
